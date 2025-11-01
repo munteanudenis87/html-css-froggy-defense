@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.flex-container{
+    display: flex;
+}
+.img{
+    border-radius: 1em 0em 0em 1em;
+    border-right: 2px solid brown;
+}
+article.card{
+    width: 25rem;
+    height: 6rem;
+    background-color: black;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 1em;
+}
+.flex-column{
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+section.info{
+    padding: 1em;
+}
+section.info>h2{
+    text-transform: uppercase;
+}
+section.info>p:last-child{
+    color: rgb(29, 135, 221);
+}
